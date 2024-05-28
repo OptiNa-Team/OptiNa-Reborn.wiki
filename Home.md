@@ -1,5 +1,5 @@
 
-<img src="https://github.com/NotAGanesh/OptiNa-Reborn/blob/main/assets/wiki_icon.png?raw=true" alt="Wiki icon" align="right"> 
+<img src="https://github.com/OptiNa-Team/OptiNa-Reborn/blob/main/assets/wiki_icon.png?raw=true" alt="Wiki icon" align="right"> 
 <br>
 
 ### 📖 About 
@@ -27,4 +27,3 @@ OptiNa Reborn is a free and lightweight alternative of OptiFine, designed for mo
 
 
 fun fact: [Minecraft Wiki is moved check out now!](https://minecraft.wiki/)
-
