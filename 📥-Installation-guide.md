@@ -1,0 +1,1 @@
+Download [Modrinth App](https://modrinth.com/app) than click **Browse > Search > Type "**OptiNa Reborn**" click on *Install** you're done!*
