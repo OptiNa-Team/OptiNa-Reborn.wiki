@@ -3,3 +3,5 @@
 3. Select **Search**.
 4. Type “**OptiNa Reborn**”.
 5. Click **Install**.
+
+You’re all set! 🌟. Enjoy! 
