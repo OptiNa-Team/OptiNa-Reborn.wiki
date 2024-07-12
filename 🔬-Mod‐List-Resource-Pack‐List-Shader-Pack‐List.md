@@ -1,3 +1,5 @@
+<details>
+<summary>🔬Mod-List/Resource Pack-List/Shader Pack-List</summary>
 <a href="https://modrinth.com/mod/sodium" rel="nofollow">Sodium (Mod) By <strong>jellysquid3</strong></a><br>
 <a href="https://modrinth.com/mod/lithium" rel="nofollow">Lithium (Mod) By <strong>jellysquid3</strong></a><br>
 <a href="https://modrinth.com/mod/reeses-sodium-options" rel="nofollow">Reese's Sodium Options (Mod) By <strong>FlashyReese</strong></a><br>
@@ -74,3 +76,5 @@
 <a href="https://modrinth.com/resourcepack/optina-reborn-rp" rel="nofollow">OptiNa Reborn RP (Resource Pack) By <strong>NotAGanesh</strong></a><br>
 <a href="https://modrinth.com/mod/ryoamiclights" rel="nofollow">RyoamicLights (Mod) By <strong>ThinkingStudio</strong></a><br>
 <a href="https://modrinth.com/mod/obsidianui" rel="nofollow">ObsidianUI (Mod) By <strong>ThinkingStudio</strong></a><br>
+<a href="https://modrinth.com/mod/esf" rel="nofollow">[ESF] Entity Sound Features (Mod) By <strong>Traben</strong>  
+</details>
