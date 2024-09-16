@@ -1,8 +1,8 @@
 > [!NOTE]  
 > This page is still under-work 🔨.
 
-## is OptiNa Reborn Support's OptiFine Resource Packs?
-Yes, Most of Packs are supported.
+## Is OptiNa Reborn Compatible with OptiFine Resource Packs?
+**Yes**, OptiNa Reborn generally supports most OptiFine resource packs. However, there may be rare cases where specific packs might not be fully compatible due to differences in implementation or dependencies. If you encounter any issues, it's recommended to check the compatibility notes of the resource pack or reach out to the pack's creator for assistance.
 
-## is my OptiFine cape. will work on OptiNa Reborn too?
-Yes,
+## Will My OptiFine Cape Work on OptiNa Reborn?
+**Yes**, your OptiFine cape should work without any issues on OptiNa Reborn. The cape functionality is typically preserved, allowing you to enjoy your customized appearance in the game.
